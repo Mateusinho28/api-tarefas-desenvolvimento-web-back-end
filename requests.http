@@ -1,0 +1,28 @@
+### Criar
+POST http://localhost:8080/tarefas
+Content-Type: application/json
+
+{
+  "nome": "Desenvolvimento da API",
+  "dataEntrega": "2025-12-12",
+  "responsavel": "Mateus 4755436"
+}
+
+### Listar
+GET http://localhost:8080/tarefas
+
+### Obter por ID
+GET http://localhost:8080/tarefas/1
+
+### Atualizar
+PUT http://localhost:8080/tarefas/1
+Content-Type: application/json
+
+{
+  "nome": "Desenvolvimento da API - Atualizado",
+  "dataEntrega": "2025-12-12",
+  "responsavel": "Mateus 4755436"
+}
+
+### Remover
+DELETE http://localhost:8080/tarefas/1
